@@ -1,0 +1,15 @@
+## "Three strikes and you refactor"
+//@ [] 00:40
+
+!image(assets/media/three-strikes-B.svg, Three Strikes Again, 700)
+
+/*
+Il y a un principe qui a été popularisé par Martin Fowler dans son livre sur le refactoring.
+La règle de 3 : on refactore à la 3ème occurrence d'un schéma qui se répète.
+
+En suivant ce principe, ici on peut passer à une solution générique de passe à droite quand on passe à Ève.
+On utilise cette passe à droite de Alice à Bob, de Bob à Claire et de David à Ève. On termine le match avec un coût de 14.
+
+On va me dire mais de Alice à Bob, ce n'était pas une passe à droite !
+Oui, mais rien ne m'empêche de la considérer comme une passe à droite en faisant pivoter Alice de 90°. Refactor !
+*/

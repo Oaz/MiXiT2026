@@ -1,0 +1,25 @@
+## Jouer sérieusement .[serious-games bigqr]
+//@ [] 01:10
+
+"Software development is a cooperative game of invention and communication" - Alistair Cockburn
+
+<div class="side-by-side">
+<video width="900" controls>
+<source src="assets/media/softwareball.mp4" type="video/mp4">
+</video>
+<div class='sd-qrcode' data-url='https://olivier.azeau.com/'></div>
+</div>
+
+https://olivier.azeau.com/
+
+/*
+Alistair Cockburn a défini le développement logiciel comme un jeu coopératif d'invention et de communication.
+Moi j'en suis convaincu à 100&#37;.
+
+Le jeu auquel on vient de jouer est largement inspiré d'un jeu qui s'appelle "SoftwareBall" et qui propose des challenges de conception en équipe avec une balle. Sur cette video, vous reconnaitrez peut être la séquence du match aller avec la circulation de la balle en L.
+
+J'adore utiliser des jeux dans un contexte professionnel. Je fais ça depuis une quinzaine d'années.
+Là c'est la séquence auto-promo avec un lien vers mon site personnel où vous trouverez SoftwareBall et d'autres jeux.
+Et si le sujet vous intéresse, je vous invite à vous rapprocher de votre communauté agile locale. Vous y trouverez des personnes branchées sur les serious games.
+
+*/

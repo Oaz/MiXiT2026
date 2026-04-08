@@ -1,0 +1,16 @@
+## Chapter 4 .[no-title]
+//@ [] 00:10
+
+```blueimp-tmpl
+{
+  "url": "assets/templates/chapter.html",
+  "title": "On refait le match"
+}
+```
+
+/*
+Passons aux choses sérieuses.
+
+Après le match, on refait le match, comme aurait dit Eugène.
+
+*/

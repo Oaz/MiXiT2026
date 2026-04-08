@@ -1,0 +1,19 @@
+import getpass
+import os
+from langchain_core.language_models import BaseChatModel
+from langchain_openai import ChatOpenAI
+from Models.Model import Model
+
+
+class OpenAIPro(Model):
+  def __init__(self, model: str):
+    super().__init__(model)
+
+  def create(self, temperature) -> BaseChatModel:
+    if not os.environ.get("OPENAI_API_KEY"):
+      os.environ["OPENAI_API_KEY"] = getpass.getpass("Enter your OpenAI API key: ")
+    return ChatOpenAI(
+      model=self.name,
+      temperature=temperature,
+      max_tokens=None,
+    )

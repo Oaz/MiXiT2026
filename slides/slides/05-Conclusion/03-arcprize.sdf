@@ -1,0 +1,20 @@
+## Des modèles qui ne savent pas jouer .[bigqr]
+//@ [] 00:40
+
+<div class="side-by-side">
+<div class="imgrow">
+!image(assets/media/arcprize.png, ARC Prize, 600)
+</div>
+<div class='sd-qrcode' data-url='https://arcprize.org/arc-agi/3'></div>
+</div>
+
+https://arcprize.org/arc-agi/3
+
+/*
+On peut faire un parallèle avec des jeux où les règles ne sont pas clairement explicitées.
+
+Dans la version 3 de ARC AGI, des agents IA doivent découvrir des environnements inconnus sous forme de jeu.
+
+Les meilleurs modèles du moment ont des résultats tellement faibles que, en moyenne, leur capacité n'est même pas 1&#37; de celle des humains.
+
+*/

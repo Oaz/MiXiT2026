@@ -1,0 +1,52 @@
+## Un jeu sans règles .[big-svg]
+//@ [] 00:50
+
+```mermaid
+mindmap
+  Principes
+    Misc
+      DRY - Dont Repeat Yourself
+      KISS - Keep It Simple, Stupid
+      YAGNI - You Arent Gonna Need It
+      Least Astonishment
+      Least Knowledge - Law of Demeter
+      Three Strikes and You Refactor
+      Tell, Dont Ask
+      Composition Over Inheritance
+      Program to an Interface
+    SOLID
+      Single Responsibility
+      Open/Closed
+      Liskov Substitution
+      Interface Segregation
+      Dependency Inversion
+    Package Cohesion
+      Release Reuse Equivalency
+      Common Closure
+      Common Reuse
+    Package Coupling
+      Acyclic Dependencies
+      Stable Dependencies
+      Stable Abstractions
+    GRASP
+      Information Expert
+      Creator
+      Controller
+      Low Coupling
+      High Cohesion
+      Polymorphism
+      Pure Fabrication
+      Indirection
+      Protected Variations
+    ...
+```
+
+/*
+On arrive à la 2ème conclusion : concevoir un logiciel, c'est jouer à un jeu où on a essayé d'établir des principes mais il n'existe pas vraiment de règles. Donc, ayez des principes. Il y en a des dizaines, ce schéma est loin d'être exhaustif.
+
+On vient d'en voir quelques uns (responsabilité unique, ouvert/fermé, inversion des dépendances) qui font partie d'un groupe que l'on appelle SOLID, ici en bleu.
+
+Savoir écrire du code, c'est utile mais avec les outils qu'on a aujourd'hui c'est devenu ce que l'on appelle en économie une commodité, c'est à dire un produit de consommation courante largement standardisé.
+Ce n'est pas du tout le cas pour les principes de conception qui vont permettre de créer de la valeur dans la durée. C'est là qu'il faut investir aujourd'hui. Le code, il faut surtout savoir le lire et le comprendre.
+
+*/
